@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kado Untukmu</title>
+
+<link rel="stylesheet" href="https://feeldreams.github.io/heihbd/style.css">
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+<style>
+body{
+  margin:0;
+  font-family:sans-serif;
+  background:black;
+  color:white;
+  text-align:center;
+}
+
+#kado{
+  width:120px;
+  margin-top:150px;
+  cursor:pointer;
+  transition:0.5s;
+}
+
+#kado:hover{
+  transform:scale(1.1);
+}
+
+#pesan{
+  display:none;
+  font-size:22px;
+  margin-top:30px;
+}
+</style>
+</head>
+
+<body>
+
+<h2>Klik Kadonya 🎁</h2>
+
+<img id="kado" src="https://feeldreams.github.io/kadoin.png">
+
+<div id="pesan">
+  <h1>🎂 Selamat Ulang Tahun aniq 🎂</h1>
+  <p>Semoga di umur yang nambah satu ini kamu nambah semangat dalam menggapai semua wish kamu dan tetap menjadi aniq yang ali dan orang lain kenal :).wish you all the best.   hahaha maaf agak alay dikitt ❤️</p>
+</div>
+
+<audio id="musik" src="https://feeldreams.github.io/audio/hbd.mp3"></audio>
+
+<script>
+let kado = document.getElementById("kado");
+let pesan = document.getElementById("pesan");
+let musik = document.getElementById("musik");
+
+kado.onclick = function(){
+    musik.play();
+
+    Swal.fire({
+      title: "Ada pesan untukmu 😊",
+      text: "Klik OK untuk melihat",
+      icon: "success"
+    }).then(()=>{
+        pesan.style.display="block";
+        kado.style.display="none";
+    });
+}
+</script>
+
+</body>
+</html>
